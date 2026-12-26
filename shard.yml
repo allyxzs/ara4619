@@ -1,0 +1,10 @@
+name: ara4619
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Motors & Actuators Curator — motors & actuators curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4619, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4619:
+    main: src/main.cr
