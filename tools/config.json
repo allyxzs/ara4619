@@ -1,0 +1,33 @@
+{
+ "n": 4619,
+ "name": "Motors & Actuators Curator",
+ "function": "motors & actuators curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#06d6a0",
+ "layout": "bench",
+ "port": 46190,
+ "defaults": [
+  36.0,
+  9.0,
+  2.0,
+  9.0
+ ],
+ "result": [
+  27.0,
+  3.0,
+  27.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (motor tests)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"30\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"6\"/><circle cx=\"60\" cy=\"60\" r=\"9\" fill=\"#06d6a0\"/><path d=\"M60 30 V14 M60 90 v16 M30 60 H14 M90 60 h16 M39 39 L28 28 M81 81 l11 11\" stroke=\"#06d6a0\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
